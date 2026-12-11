@@ -1,0 +1,64 @@
+<project xmlns="https://maven.apache.org/POM/4.0.0" xmlns:xsi="https://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+<modelVersion>4.0.0</modelVersion>
+<groupId>DOTE-Automation-Framework</groupId>
+<artifactId>DOTE-Automation-Framework</artifactId>
+<version>0.0.1-SNAPSHOT</version>
+<properties>
+<!--  Selenium 4 needs Java 11 or newer. Use 17 if your JDK is 17+.  -->
+<maven.compiler.source>11</maven.compiler.source>
+<maven.compiler.target>11</maven.compiler.target>
+<maven.compiler.release>11</maven.compiler.release>
+<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+</properties>
+<dependencies>
+<!--  Selenium  -->
+<dependency>
+<groupId>org.seleniumhq.selenium</groupId>
+<artifactId>selenium-java</artifactId>
+<version>4.34.0</version>
+</dependency>
+<!--  TestNG  -->
+<dependency>
+<groupId>org.testng</groupId>
+<artifactId>testng</artifactId>
+<version>7.10.2</version>
+<scope>test</scope>
+</dependency>
+<!--  WebDriverManager (optional: Selenium 4.6+ downloads chromedriver itself)  -->
+<dependency>
+<groupId>io.github.bonigarcia</groupId>
+<artifactId>webdrivermanager</artifactId>
+<version>5.9.2</version>
+</dependency>
+<!--  Apache POI  -->
+<dependency>
+<groupId>org.apache.poi</groupId>
+<artifactId>poi</artifactId>
+<version>5.4.1</version>
+</dependency>
+<!--  Apache POI Excel XLSX  -->
+<dependency>
+<groupId>org.apache.poi</groupId>
+<artifactId>poi-ooxml</artifactId>
+<version>5.4.1</version>
+</dependency>
+<!--  Silences POI's "Log4j2 could not find a logging implementation" warning  -->
+<dependency>
+<groupId>org.apache.logging.log4j</groupId>
+<artifactId>log4j-core</artifactId>
+<version>2.24.3</version>
+</dependency>
+</dependencies>
+<build>
+<plugins>
+<plugin>
+<groupId>org.apache.maven.plugins</groupId>
+<artifactId>maven-compiler-plugin</artifactId>
+<version>3.13.0</version>
+<configuration>
+<release>11</release>
+</configuration>
+</plugin>
+</plugins>
+</build>
+</project>

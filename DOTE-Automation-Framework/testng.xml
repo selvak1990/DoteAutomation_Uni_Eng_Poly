@@ -1,0 +1,21 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="DOTE Automation Suite">
+
+    <test name="Smoke Tests">
+
+        <classes>
+
+            <class name="tests.LoginTest"/>
+
+            <class name="tests.DashboardTest"/>
+
+            <class name="tests.SearchCollegeTest"/>
+
+            <class name="tests.CollegeNavigationTest"/>
+
+        </classes>
+
+    </test>
+
+</suite>
